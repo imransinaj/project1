@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary SEO Metadata -->
+  <title>Imran Sinaj | B.Tech Student &amp; Aspiring Software Developer</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Imran Sinaj — a 20-year-old B.Tech student and aspiring software developer passionate about clean frontend engineering, creative web experiences, and problem solving."
+  />
+  <meta
+    name="keywords"
+    content="Imran Sinaj, B.Tech Student, Aspiring Software Developer, Web Developer Portfolio, Frontend Developer, HTML, CSS, JavaScript"
+  />
+  <meta name="author" content="Imran Sinaj" />
+  <meta name="theme-color" content="#070912" />
+
+  <!-- Open Graph / Social Sharing Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Imran Sinaj | B.Tech Student &amp; Aspiring Software Developer" />
+  <meta
+    property="og:description"
+    content="Explore the personal portfolio, education, sample skills, projects, and contact details of Imran Sinaj."
+  />
+  <meta property="og:image" content="assets/images/profile.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Imran Sinaj | Personal Portfolio" />
+  <meta
+    name="twitter:description"
+    content="20-year-old B.Tech student &amp; aspiring software developer building meaningful digital experiences."
+  />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome 6 Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Page Loading Animation -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-monogram">
+        <span class="monogram-text">IS</span>
+        <span class="monogram-ring"></span>
+      </div>
+      <div class="preloader-bar">
+        <span class="preloader-bar-fill"></span>
+      </div>
+      <p class="preloader-label">Initializing Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- Subtle Custom Desktop Cursor (Disabled automatically on touch / reduced-motion) -->
+  <div id="cursor-dot" class="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Ambient Background Layers -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- =========================================================
+       HEADER & NAVIGATION
+  ========================================================== -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="Imran Sinaj Home">
+        <span class="brand-mark" aria-hidden="true">IS</span>
+        <span class="brand-name">IMRAN<span>SINAJ</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-sm btn-outline header-cta">
+          <span>Hire / Connect</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+
+        <button
+          id="mobile-menu-toggle"
+          class="hamburger-btn"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav" class="mobile-nav" aria-hidden="true">
+      <nav aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link" data-section="about">About Me</a></li>
+          <li><a href="#education" class="mobile-nav-link" data-section="education">Education</a></li>
+          <li><a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#services" class="mobile-nav-link" data-section="services">What I Do</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         HERO SECTION
+    ========================================================== -->
+    <section id="home" class="hero-section">
+      <!-- Vanilla JS Particle Canvas -->
+      <canvas id="hero-particles" class="hero-particles" aria-hidden="true"></canvas>
+
+      <!-- Floating Decorative Elements -->
+      <div class="hero-decor" aria-hidden="true">
+        <div class="float-shape shape-ring"></div>
+        <div class="float-shape shape-cross"></div>
+        <div class="float-chip chip-1">
+          <i class="fa-solid fa-code"></i>
+          <span>Clean Code</span>
+        </div>
+        <div class="float-chip chip-2">
+          <i class="fa-solid fa-layer-group"></i>
+          <span>UI / UX Craft</span>
+        </div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-greeting reveal-up">
+            <span class="status-dot" aria-hidden="true"></span>
+            HELLO, I'M
+          </p>
+
+          <h1 class="hero-title reveal-up" data-delay="100">
+            <span class="text-gradient">IMRAN SINAJ</span>
+          </h1>
+
+          <p class="hero-subtitle reveal-up" data-delay="180">
+            B.Tech Student <span class="divider">|</span> Aspiring Developer <span class="divider">|</span> Tech Enthusiast
+          </p>
+
+          <div class="hero-typing-wrap reveal-up" data-delay="240" aria-live="polite">
+            <span class="typing-prefix">&gt;_</span>
+            <span id="typing-text" class="typing-text">Building Meaningful Digital Experiences</span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-description reveal-up" data-delay="300">
+            I'm Imran Sinaj, a 20-year-old B.Tech student passionate about technology, creativity, and building meaningful digital experiences.
+          </p>
+
+          <div class="hero-cta-group reveal-up" data-delay="360">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+            </a>
+            <a href="#contact" class="btn btn-glass">
+              <span>Contact Me</span>
+              <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="hero-meta-strip reveal-up" data-delay="420">
+            <div class="meta-pill">
+              <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+              <span>B.Tech (Currently Studying)</span>
+            </div>
+            <div class="meta-pill">
+              <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+              <span>Age 20 • Open to Learning &amp; Projects</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Professional Profile Image Placeholder -->
+        <div class="hero-visual reveal-scale" data-delay="220">
+          <div class="profile-frame glass-card">
+            <div class="profile-glow" aria-hidden="true"></div>
+            <div class="profile-image-wrap">
+              <img
+                src="assets/images/profile.jpg"
+                alt="Imran Sinaj"
+                width="500"
+                height="560"
+                class="profile-image"
+              />
+            </div>
+
+            <div class="profile-badge badge-top glass-pill">
+              <span class="pulse-indicator" aria-hidden="true"></span>
+              <span>Aspiring Software Developer</span>
+            </div>
+
+            <div class="profile-badge badge-bottom glass-pill">
+              <i class="fa-solid fa-terminal" aria-hidden="true"></i>
+              <span>Frontend &amp; Problem Solving</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Down Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll down to About Me section">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-text">Scroll Down</span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         ABOUT ME SECTION
+    ========================================================== -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">01 / INTRODUCTION</span>
+          <h2 class="section-title">ABOUT ME</h2>
+          <p class="section-lead">
+            Driven by curiosity, grounded in engineering fundamentals, and focused on building software with clarity and purpose.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative glass-card reveal-up">
+            <div class="card-accent-line" aria-hidden="true"></div>
+            <h3 class="about-heading">Crafting Skills Into Impactful Software</h3>
+            <p class="about-lead-text">
+              I'm a 20-year-old B.Tech student with a passion for technology, programming, and innovation. I enjoy learning new technologies, exploring creative ideas, and developing projects that solve real-world problems. I'm constantly improving my skills and working towards becoming a skilled software developer.
+            </p>
+            <p class="about-secondary-text">
+              Whether I am designing clean, responsive web interfaces or strengthening my problem-solving foundations in core programming languages, I approach every project as an opportunity to write thoughtful code and deliver smooth user experiences.
+            </p>
+
+            <div class="about-actions">
+              <a
+                href="assets/Imran-CV.pdf"
+                download="Imran-CV.pdf"
+                class="btn btn-primary"
+                id="download-cv-btn"
+              >
+                <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                <span>Download CV</span>
+              </a>
+              <span class="placeholder-hint">
+                <i class="fa-regular fa-circle-info" aria-hidden="true"></i>
+                Uses editable placeholder PDF at <code>assets/Imran-CV.pdf</code>
+              </span>
+            </div>
+          </div>
+
+          <div class="about-details-grid">
+            <article class="info-card glass-card reveal-up" data-delay="80">
+              <div class="info-icon icon-blue">
+                <i class="fa-solid fa-user-astronaut" aria-hidden="true"></i>
+              </div>
+              <h4>Personal Profile</h4>
+              <ul class="info-list">
+                <li><strong>Name:</strong> Imran Sinaj</li>
+                <li><strong>Age:</strong> 20 Years</li>
+                <li><strong>Focus:</strong> Aspiring Software Developer</li>
+              </ul>
+            </article>
+
+            <article class="info-card glass-card reveal-up" data-delay="140">
+              <div class="info-icon icon-purple">
+                <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+              </div>
+              <h4>Education Details</h4>
+              <p>
+                Pursuing a <strong>Bachelor of Technology (B.Tech)</strong> degree, building a strong foundation in computer science concepts and software development.
+              </p>
+            </article>
+
+            <article class="info-card glass-card reveal-up" data-delay="200">
+              <div class="info-icon icon-cyan">
+                <i class="fa-solid fa-compass-drafting" aria-hidden="true"></i>
+              </div>
+              <h4>Career Interests</h4>
+              <p>
+                Frontend Engineering, Full-Stack Web Applications, Clean UI/UX Architecture, and Algorithmic Problem Solving.
+              </p>
+            </article>
+
+            <article class="info-card glass-card reveal-up" data-delay="260">
+              <div class="info-icon icon-gradient">
+                <i class="fa-solid fa-sparkles" aria-hidden="true"></i>
+              </div>
+              <h4>Personal Interests</h4>
+              <p>
+                Exploring emerging tech trends, creative digital design, experimenting with modern developer tools, and continuous self-growth.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EDUCATION SECTION (TIMELINE)
+    ========================================================== -->
+    <section id="education" class="section education-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">02 / ACADEMIC JOURNEY</span>
+          <h2 class="section-title">EDUCATION</h2>
+          <p class="section-lead">
+            Academic milestones and ongoing engineering studies. Placeholder fields are clearly marked for easy personalization.
+          </p>
+        </div>
+
+        <div class="timeline" id="education-timeline">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-progress"></div>
+          </div>
+
+          <!-- Primary B.Tech Milestone -->
+          <article class="timeline-item reveal-up">
+            <div class="timeline-node" aria-hidden="true">
+              <span class="node-core"></span>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="status-badge status-active">
+                  <span class="pulse-dot" aria-hidden="true"></span>
+                  Currently Studying
+                </span>
+                <span class="timeline-year editable-tag" title="Editable Placeholder">
+                  Graduation Year: [Edit Year, e.g., 2027]
+                </span>
+              </div>
+
+              <h3 class="timeline-degree">Bachelor of Technology (B.Tech)</h3>
+              <p class="timeline-institution">
+                <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+                <span>[Editable Placeholder: Your University / Institute Name]</span>
+              </p>
+
+              <p class="timeline-desc">
+                Developing core engineering competencies across programming fundamentals, data structures, web technologies, software design principles, and collaborative project building.
+              </p>
+
+              <div class="timeline-tags">
+                <span class="tag">Core Programming</span>
+                <span class="tag">Web Development</span>
+                <span class="tag">Software Engineering</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Optional Editable Prior Milestone -->
+          <article class="timeline-item reveal-up" data-delay="120">
+            <div class="timeline-node" aria-hidden="true">
+              <span class="node-core"></span>
+            </div>
+            <div class="timeline-card glass-card timeline-card-muted">
+              <div class="timeline-top">
+                <span class="status-badge status-editable">Optional / Editable Entry</span>
+                <span class="timeline-year editable-tag">[Edit Completion Year]</span>
+              </div>
+
+              <h3 class="timeline-degree">[Higher Secondary / Pre-Engineering]</h3>
+              <p class="timeline-institution">
+                <i class="fa-solid fa-school" aria-hidden="true"></i>
+                <span>[Editable Placeholder: Your School / College Name]</span>
+              </p>
+
+              <p class="timeline-desc">
+                Use this optional timeline slot to add your 12th-grade / higher secondary institution, stream, or notable academic achievements.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SKILLS SECTION
+    ========================================================== -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">03 / TECHNICAL TOOLKIT</span>
+          <h2 class="section-title">SKILLS &amp; TECHNOLOGIES</h2>
+          <p class="section-lead">
+            A structured overview of technologies I work with and continue to sharpen.
+          </p>
+          <div class="sample-notice glass-pill">
+            <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>
+            <span>
+              <strong>Editable Sample Skills:</strong> Percentages below are customizable sample indicators, not verified proficiency scores. Edit <code>data-progress</code> values directly in <code>index.html</code>.
+            </span>
+          </div>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="skills-filter reveal-up" role="tablist" aria-label="Filter skills by category">
+          <button class="filter-btn active" type="button" role="tab" aria-selected="true" data-filter="all">
+            All Skills
+          </button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="programming">
+            Programming
+          </button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="frontend">
+            Frontend
+          </button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="tools">
+            Tools
+          </button>
+        </div>
+
+        <!-- Grouped Skill Categories -->
+        <div class="skills-groups">
+          <!-- Group 1: Programming -->
+          <div class="skill-group reveal-up" data-category="programming">
+            <div class="group-header">
+              <div class="group-icon icon-blue">
+                <i class="fa-solid fa-terminal" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3 class="group-title">Programming</h3>
+                <p class="group-subtitle">Core languages for logic, problem solving &amp; application development</p>
+              </div>
+            </div>
+
+            <div class="skills-grid">
+              <article class="skill-card glass-card" data-progress="75">
+                <div class="skill-card-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-icon"><i class="fa-solid fa-c" aria-hidden="true"></i></span>
+                    <h4>C</h4>
+                  </div>
+                  <span class="skill-percent">75%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="C sample skill level" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill"></div>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-progress="75">
+                <div class="skill-card-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+                    <h4>C++</h4>
+                  </div>
+                  <span class="skill-percent">75%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="C++ sample skill level" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill"></div>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-progress="70">
+                <div class="skill-card-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-icon"><i class="fa-brands fa-java" aria-hidden="true"></i></span>
+                    <h4>Java</h4>
+                  </div>
+                  <span class="skill-percent">70%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="Java sample skill level" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill"></div>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-progress="72">
+                <div class="skill-card-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-icon"><i class="fa-brands fa-python" aria-hidden="true"></i></span>
+                    <h4>Python</h4>
+                  </div>
+                  <span class="skill-percent">72%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="Python sample skill level" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill"></div>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-progress="80">
+                <div class="skill-card-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-icon"><i class="fa-brands fa-js" aria-hidden="true"></i></span>
+                    <h4>JavaScript</h4>
+                  </div>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="JavaScript sample skill level" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill"></div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Group 2: Frontend -->
+          <div class="skill-group reveal-up" data-category="frontend">
+            <div class="group-header">
+              <div class="group-icon icon-purple">
+                <i class="fa-solid fa-palette" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3 class="group-title">Frontend</h3>
+                <p class="group-subtitle">Modern web standards, visual styling &amp; cross-device layouts</p>
+              </div>
+            </div>
+
+            <div class="skills-grid">
+              <article class="skill-card glass-card" data-progress="90">
+                <div class="skill-card-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-icon"><i class="fa-brands fa-html5" aria-hidden="true"></i></span>
+                    <h4>HTML</h4>
+                  </div>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="HTML sample skill level" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill"></div>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-progress="85">
+                <div class="skill-card-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-icon"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i></span>
+                    <h4>CSS</h4>
+                  </div>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="CSS sample skill level" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill"></div>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-progress="85">
+                <div class="skill-card-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-icon"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></span>
+                    <h4>Responsive Web Design</h4>
+                  </div>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="Responsive Web Design sample skill level" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill"></div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Group 3: Tools -->
+          <div class="skill-group reveal-up" data-category="tools">
+            <div class="group-header">
+              <div class="group-icon icon-cyan">
+                <i class="fa-solid fa-toolbox" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3 class="group-title">Tools</h3>
+                <p class="group-subtitle">Version control, collaboration &amp; everyday developer workflow</p>
+              </div>
+            </div>
+
+            <div class="skills-grid">
+              <article class="skill-card glass-card" data-progress="80">
+                <div class="skill-card-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-icon"><i class="fa-brands fa-git-alt" aria-hidden="true"></i></span>
+                    <h4>Git</h4>
+                  </div>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="Git sample skill level" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill"></div>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-progress="82">
+                <div class="skill-card-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
+                    <h4>GitHub</h4>
+                  </div>
+                  <span class="skill-percent">82%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="GitHub sample skill level" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill"></div>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-progress="88">
+                <div class="skill-card-head">
+                  <div class="skill-name-wrap">
+                    <span class="skill-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span>
+                    <h4>VS Code</h4>
+                  </div>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="VS Code sample skill level" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill"></div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS SECTION
+    ========================================================== -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">04 / SELECTED WORK</span>
+          <h2 class="section-title">FEATURED PROJECTS</h2>
+          <p class="section-lead">
+            Editable sample projects showcasing clean interface design, responsive layouts, and structured problem solving. Replace the placeholder repository and demo URLs with your live links.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Personal Portfolio Website -->
+          <article class="project-card glass-card reveal-up">
+            <div class="project-media">
+              <img
+                src="assets/images/project-portfolio.svg"
+                alt="Preview mockup of Personal Portfolio Website"
+                width="800"
+                height="500"
+                loading="lazy"
+              />
+              <span class="project-badge">Sample Project 01</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Personal Portfolio Website</h3>
+              <p class="project-desc">
+                A dark-themed, responsive developer portfolio featuring glassmorphism, interactive particle effects, smooth scroll animations, and accessible static architecture.
+              </p>
+
+              <ul class="project-tags" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Responsive UI</li>
+              </ul>
+
+              <div class="project-links">
+                <a
+                  href="#placeholder-github-portfolio"
+                  class="btn btn-sm btn-glass project-action"
+                  data-placeholder="true"
+                  data-project="Personal Portfolio Website"
+                  data-link-type="GitHub Repository"
+                  data-sample-url="https://github.com/your-username/personal-portfolio"
+                >
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+                <a
+                  href="#home"
+                  class="btn btn-sm btn-primary project-action"
+                  data-placeholder="true"
+                  data-project="Personal Portfolio Website"
+                  data-link-type="Live Demo"
+                  data-sample-url="https://your-portfolio-demo.example.com"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+              <p class="placeholder-note">Placeholder links — replace with your GitHub &amp; live URL</p>
+            </div>
+          </article>
+
+          <!-- Project 2: E-Commerce Website -->
+          <article class="project-card glass-card reveal-up" data-delay="100">
+            <div class="project-media">
+              <img
+                src="assets/images/project-ecommerce.svg"
+                alt="Preview mockup of E-Commerce Website"
+                width="800"
+                height="500"
+                loading="lazy"
+              />
+              <span class="project-badge">Sample Project 02</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">E-Commerce Website</h3>
+              <p class="project-desc">
+                A modern digital storefront concept with product catalog filtering, interactive cart state, responsive product cards, and an intuitive checkout flow design.
+              </p>
+
+              <ul class="project-tags" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS Grid</li>
+                <li>JavaScript</li>
+                <li>UI/UX</li>
+              </ul>
+
+              <div class="project-links">
+                <a
+                  href="#placeholder-github-ecommerce"
+                  class="btn btn-sm btn-glass project-action"
+                  data-placeholder="true"
+                  data-project="E-Commerce Website"
+                  data-link-type="GitHub Repository"
+                  data-sample-url="https://github.com/your-username/ecommerce-website"
+                >
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+                <a
+                  href="#placeholder-demo-ecommerce"
+                  class="btn btn-sm btn-primary project-action"
+                  data-placeholder="true"
+                  data-project="E-Commerce Website"
+                  data-link-type="Live Demo"
+                  data-sample-url="https://your-ecommerce-demo.example.com"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+              <p class="placeholder-note">Placeholder links — replace with your GitHub &amp; live URL</p>
+            </div>
+          </article>
+
+          <!-- Project 3: Student Management System -->
+          <article class="project-card glass-card reveal-up" data-delay="200">
+            <div class="project-media">
+              <img
+                src="assets/images/project-student-mgmt.svg"
+                alt="Preview mockup of Student Management System"
+                width="800"
+                height="500"
+                loading="lazy"
+              />
+              <span class="project-badge">Sample Project 03</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Student Management System</h3>
+              <p class="project-desc">
+                An academic records management interface designed for organizing student profiles, attendance summaries, course enrollments, and quick record search.
+              </p>
+
+              <ul class="project-tags" aria-label="Technologies used">
+                <li>Java / Python</li>
+                <li>HTML &amp; CSS</li>
+                <li>JavaScript</li>
+                <li>Data Logic</li>
+              </ul>
+
+              <div class="project-links">
+                <a
+                  href="#placeholder-github-sms"
+                  class="btn btn-sm btn-glass project-action"
+                  data-placeholder="true"
+                  data-project="Student Management System"
+                  data-link-type="GitHub Repository"
+                  data-sample-url="https://github.com/your-username/student-management-system"
+                >
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+                <a
+                  href="#placeholder-demo-sms"
+                  class="btn btn-sm btn-primary project-action"
+                  data-placeholder="true"
+                  data-project="Student Management System"
+                  data-link-type="Live Demo"
+                  data-sample-url="https://your-sms-demo.example.com"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+              <p class="placeholder-note">Placeholder links — replace with your GitHub &amp; live URL</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SERVICES / WHAT I DO SECTION
+    ========================================================== -->
+    <section id="services" class="section services-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">05 / CAPABILITIES</span>
+          <h2 class="section-title">WHAT I DO</h2>
+          <p class="section-lead">
+            Combining clean code, thoughtful aesthetics, and structured problem solving to craft modern web experiences.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card glass-card reveal-up">
+            <div class="service-icon icon-blue">
+              <i class="fa-solid fa-globe" aria-hidden="true"></i>
+            </div>
+            <h3>Web Development</h3>
+            <p>
+              Building structured, fast-loading, and maintainable websites using clean HTML5, CSS3, and modular vanilla JavaScript.
+            </p>
+            <span class="service-index" aria-hidden="true">01</span>
+          </article>
+
+          <article class="service-card glass-card reveal-up" data-delay="90">
+            <div class="service-icon icon-purple">
+              <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+            </div>
+            <h3>Frontend Development</h3>
+            <p>
+              Translating modern UI concepts into interactive, accessible interfaces with smooth micro-interactions and visual polish.
+            </p>
+            <span class="service-index" aria-hidden="true">02</span>
+          </article>
+
+          <article class="service-card glass-card reveal-up" data-delay="180">
+            <div class="service-icon icon-cyan">
+              <i class="fa-solid fa-tablet-screen-button" aria-hidden="true"></i>
+            </div>
+            <h3>Responsive Website Design</h3>
+            <p>
+              Designing fluid layouts with Flexbox and CSS Grid that adapt seamlessly across smartphones, tablets, laptops, and large monitors.
+            </p>
+            <span class="service-index" aria-hidden="true">03</span>
+          </article>
+
+          <article class="service-card glass-card reveal-up" data-delay="270">
+            <div class="service-icon icon-gradient">
+              <i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i>
+            </div>
+            <h3>Creative Problem Solving</h3>
+            <p>
+              Breaking down technical challenges into clear, logical steps to engineer practical solutions and continuously learn new concepts.
+            </p>
+            <span class="service-index" aria-hidden="true">04</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION
+    ========================================================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">06 / GET IN TOUCH</span>
+          <h2 class="section-title">LET'S CONNECT</h2>
+          <p class="section-lead">
+            Have a project idea, collaboration opportunity, or just want to say hello? Reach out using the channels or message form below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Details Column -->
+          <div class="contact-info reveal-up">
+            <div class="glass-card contact-details-card">
+              <h3>Contact Information</h3>
+              <p class="contact-note">
+                All contact details below are editable placeholders — update them in <code>index.html</code> and <code>js/script.js</code>.
+              </p>
+
+              <div class="contact-items">
+                <div class="contact-item">
+                  <div class="contact-item-icon icon-blue">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                  </div>
+                  <div class="contact-item-body">
+                    <span class="contact-label">Email (Placeholder)</span>
+                    <a href="mailto:imran.sinaj@example.com" class="contact-value" id="contact-email-link">
+                      imran.sinaj@example.com
+                    </a>
+                  </div>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    id="copy-email-btn"
+                    data-copy="imran.sinaj@example.com"
+                    aria-label="Copy placeholder email address"
+                    title="Copy email"
+                  >
+                    <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                  </button>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-item-icon icon-purple">
+                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                  </div>
+                  <div class="contact-item-body">
+                    <span class="contact-label">Phone (Placeholder)</span>
+                    <a href="tel:+910000000000" class="contact-value">+91 00000 00000</a>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-item-icon icon-cyan">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                  </div>
+                  <div class="contact-item-body">
+                    <span class="contact-label">Location (Placeholder)</span>
+                    <span class="contact-value">[Your City, Country]</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-socials-wrap">
+                <span class="contact-label">Social Profiles (Placeholders)</span>
+                <div class="social-pills">
+                  <a
+                    href="https://linkedin.com/in/your-profile"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-pill"
+                    data-placeholder="true"
+                    data-project="LinkedIn Profile"
+                    data-link-type="Social Profile"
+                    data-sample-url="https://linkedin.com/in/your-profile"
+                  >
+                    <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                    <span>LinkedIn</span>
+                  </a>
+                  <a
+                    href="https://github.com/your-username"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-pill"
+                    data-placeholder="true"
+                    data-project="GitHub Profile"
+                    data-link-type="Social Profile"
+                    data-sample-url="https://github.com/your-username"
+                  >
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                    <span>GitHub</span>
+                  </a>
+                  <a
+                    href="https://instagram.com/your-handle"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-pill"
+                    data-placeholder="true"
+                    data-project="Instagram Profile"
+                    data-link-type="Social Profile"
+                    data-sample-url="https://instagram.com/your-handle"
+                  >
+                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                    <span>Instagram</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="contact-form-wrap reveal-up" data-delay="120">
+            <form id="contact-form" class="glass-card contact-form" novalidate>
+              <h3>Send a Message</h3>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Your Name</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="e.g. Alex Carter"
+                    required
+                    autocomplete="name"
+                  />
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Your Email</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    placeholder="e.g. alex@example.com"
+                    required
+                    autocomplete="email"
+                  />
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  placeholder="Project inquiry, internship, or hello"
+                  required
+                />
+                <span class="field-error" id="error-subject" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Send Message</span>
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              </button>
+
+              <p class="form-static-notice">
+                <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                <span>
+                  Static site notice: Submitting opens your default email app via <code>mailto:</code>. Connect an external form service (such as Formspree or Web3Forms) for direct automated delivery.
+                </span>
+              </p>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo" aria-label="Imran Sinaj Back to Top">
+            <span class="brand-mark" aria-hidden="true">IS</span>
+            <span class="brand-name">IMRAN<span>SINAJ</span></span>
+          </a>
+          <p class="footer-tagline">
+            B.Tech student &amp; aspiring software developer crafting clean, modern, and meaningful digital experiences.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-socials" aria-label="Social Media Links">
+          <a
+            href="https://linkedin.com/in/your-profile"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn Profile (Placeholder)"
+            data-placeholder="true"
+            data-project="LinkedIn Profile"
+            data-link-type="Social Profile"
+            data-sample-url="https://linkedin.com/in/your-profile"
+          >
+            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+          <a
+            href="https://github.com/your-username"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub Profile (Placeholder)"
+            data-placeholder="true"
+            data-project="GitHub Profile"
+            data-link-type="Social Profile"
+            data-sample-url="https://github.com/your-username"
+          >
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </a>
+          <a
+            href="https://instagram.com/your-handle"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram Profile (Placeholder)"
+            data-placeholder="true"
+            data-project="Instagram Profile"
+            data-link-type="Social Profile"
+            data-sample-url="https://instagram.com/your-handle"
+          >
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; <span id="current-year">2026</span> <strong>Imran Sinaj</strong>. All rights reserved.
+        </p>
+
+        <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">
+          <span>Back to Top</span>
+          <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Placeholder Link Preview Modal -->
+  <div
+    id="placeholder-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-card glass-card">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close modal">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <div class="modal-badge">
+        <i class="fa-solid fa-link" aria-hidden="true"></i>
+        <span id="modal-link-type">Placeholder Link</span>
+      </div>
+      <h3 id="modal-title" class="modal-title">Project Link Placeholder</h3>
+      <p id="modal-desc" class="modal-desc">
+        This button currently points to a sample placeholder link so nothing breaks while browsing locally.
+      </p>
+      <div class="modal-url-box">
+        <code><span id="modal-sample-url">https://github.com/your-username/repo</span></code>
+      </div>
+      <p class="modal-tip">
+        To activate your real link, replace the <code>href</code> in <code>index.html</code> and remove <code>data-placeholder="true"</code>.
+      </p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="modal-ok-btn">Got It</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Feedback Container -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Main JavaScript -->
+  <script defer src="js/script.js"></script>
+</body>
+</html>

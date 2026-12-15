@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Personal Portfolio Website UI Mockup">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070913" />
+      <stop offset="100%" stop-color="#11172d" />
+    </linearGradient>
+    <linearGradient id="acc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)" />
+  <rect width="800" height="500" fill="url(#glow)" />
+
+  <!-- Browser Window -->
+  <rect x="48" y="42" width="704" height="416" rx="18" fill="#0d1224" stroke="#ffffff" stroke-opacity="0.12" />
+  <rect x="48" y="42" width="704" height="42" rx="18" fill="#131a33" />
+  <rect x="48" y="68" width="704" height="16" fill="#131a33" />
+  <circle cx="76" cy="63" r="5" fill="#ef4444" fill-opacity="0.8" />
+  <circle cx="94" cy="63" r="5" fill="#f59e0b" fill-opacity="0.8" />
+  <circle cx="112" cy="63" r="5" fill="#10b981" fill-opacity="0.8" />
+  <rect x="260" y="54" width="280" height="18" rx="9" fill="#090d1a" stroke="#ffffff" stroke-opacity="0.08" />
+
+  <!-- Navbar Preview -->
+  <rect x="84" y="106" width="84" height="12" rx="6" fill="url(#acc)" />
+  <rect x="520" y="108" width="38" height="8" rx="4" fill="#64748b" />
+  <rect x="572" y="108" width="38" height="8" rx="4" fill="#64748b" />
+  <rect x="624" y="108" width="38" height="8" rx="4" fill="#64748b" />
+  <rect x="676" y="108" width="42" height="8" rx="4" fill="#06b6d4" />
+
+  <!-- Hero Mockup -->
+  <rect x="84" y="158" width="130" height="20" rx="10" fill="#3b82f6" fill-opacity="0.18" stroke="#3b82f6" stroke-opacity="0.45" />
+  <rect x="84" y="196" width="330" height="28" rx="6" fill="#f8fafc" fill-opacity="0.92" />
+  <rect x="84" y="234" width="250" height="22" rx="6" fill="url(#acc)" fill-opacity="0.85" />
+  <rect x="84" y="274" width="300" height="10" rx="5" fill="#94a3b8" fill-opacity="0.45" />
+  <rect x="84" y="294" width="260" height="10" rx="5" fill="#94a3b8" fill-opacity="0.35" />
+
+  <!-- CTA Buttons -->
+  <rect x="84" y="330" width="124" height="36" rx="10" fill="url(#acc)" />
+  <rect x="220" y="330" width="110" height="36" rx="10" fill="none" stroke="#06b6d4" stroke-opacity="0.65" stroke-width="1.5" />
+
+  <!-- Right Glass Card -->
+  <rect x="464" y="152" width="252" height="252" rx="22" fill="#131b36" fill-opacity="0.7" stroke="url(#acc)" stroke-opacity="0.55" />
+  <circle cx="590" cy="244" r="56" fill="#0b1021" stroke="url(#acc)" stroke-width="2" />
+  <text x="590" y="255" text-anchor="middle" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#f8fafc">IS</text>
+  <rect x="514" y="328" width="152" height="10" rx="5" fill="#cbd5e1" fill-opacity="0.6" />
+  <rect x="536" y="348" width="108" height="8" rx="4" fill="#06b6d4" fill-opacity="0.6" />
+</svg>
